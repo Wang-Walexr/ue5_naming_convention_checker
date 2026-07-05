@@ -1,0 +1,17 @@
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Content/Scenes/
+Content/Assets/
+Content/TestFolder/
+Content/EditorUtilityWidgets/
+Content/FXs/
+Content/Fab/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.suo
+.vs/
