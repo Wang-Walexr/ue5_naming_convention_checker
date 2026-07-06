@@ -219,10 +219,10 @@ already used in the Optimization Auditor.
 
 ## Success Criteria
 
-- Closing and reopening Unreal preserves all previously added or edited
-  rules with no manual save step required
-- Adding a rule for an asset type that already exists updates it in place
-  rather than creating a duplicate
-- The dropdown correctly auto-fills a sensible default prefix per type
-- A fresh project with no existing `naming_rules.json` still opens
+- [x] Closing and reopening Unreal preserves all previously added or
+  edited rules with no manual save step required
+- [x] Adding a rule for an asset type that already exists updates it in
+  place rather than creating a duplicate
+- [x] The dropdown correctly auto-fills a sensible default prefix per type
+- [x] A fresh project with no existing naming_rules.json still opens
   correctly with sensible default rules already active

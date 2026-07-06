@@ -1,6 +1,6 @@
 # UE5 Naming Convention Checker
 
-**Status:** v2 in development: persistent, editable convention rules
+**Status:** Complete
 
 An Editor Utility Widget for Unreal Engine 5.7 that scans your Content
 Browser for assets violating naming conventions and auto-fixes them in
@@ -26,7 +26,6 @@ A zero-dependency editor tool that:
 - Checks assets against a fully editable convention map
 - Shows colour-coded PASS/FAIL results
 - Auto-renames failing assets in one click
-- Re-runs the check automatically after fixing
 - Lets artists add, update, or remove naming rules directly from the
   tool's UI, with a dropdown of common UE5 asset types that auto-suggests
   a sensible default prefix
@@ -35,7 +34,11 @@ A zero-dependency editor tool that:
 
 ## Demo
 
-[ Add demo video link once v2 is recorded ]
+[Watch the v2 walkthrough](https://www.youtube.com/watch?v=8dDa3FCXo6w) —
+dropdown-driven rule creation with auto-suggested prefixes, duplicate
+handling (updating an existing rule instead of creating a conflicting
+one), removing a rule, and persistence confirmed across a full editor
+restart.
 
 ## Default Convention Rules
 
@@ -55,10 +58,10 @@ Ships with these defaults out of the box, fully editable from the tool:
 - [x] Naming check with colour-coded PASS/FAIL results (v1)
 - [x] Auto-fix for failing assets (v1)
 - [x] Content Browser folder selection (v1)
-- [ ] Persistent rules file (load/save via Python)
-- [ ] Asset type dropdown with auto-suggested default prefix
-- [ ] Add/Update/Remove rule UI
-- [ ] Demo video (v2)
+- [x] Persistent rules file (load/save via Python)
+- [x] Asset type dropdown with auto-suggested default prefix
+- [x] Add/Update/Remove rule UI
+- [x] Demo video (v2)
 
 ## Installation
 
